@@ -1,0 +1,16 @@
+# Only explicitly listed public sources are eligible for staging.
+*
+!/.gitignore
+!/README.md
+!/CONTRIBUTING.md
+!/docs/
+!/docs/build.md
+!/templates/
+!/templates/review.csv
+!/templates/handoff.md
+!/tools/
+!/tools/check_card.py
+!/tests/
+!/tests/test_card.py
+!/COURSE_BUILD_PLAYBOOK.md
+!/LICENSE
