@@ -8,6 +8,16 @@ This independent working draft focuses on GSPro workflows. Use it by hand, with 
 
 **[Read the complete 12-phase playbook](COURSE_BUILD_PLAYBOOK.md)** from workspace setup and terrain alignment through playable testing, handoff and recovery.
 
+## Learning library
+
+- [Find a problem by symptom](docs/lessons.md) and see how to catch it on your next build.
+
+- [Video field guide](docs/videos.md) with 60 public lessons and exercises
+- [Troubleshooting from course reviews](docs/field-notes.md) with reproduction steps and controls
+- [Designer pre-beta checklist](templates/pre-beta.md) for each layout
+
+[Propose a reusable lesson](https://github.com/culturata/gsp-course-build-ai-playbook/issues/new?template=lesson.md) using a synthetic example. Keep course files and reviewer details private.
+
 ## First session
 
 1. Follow the [build guide](docs/build.md) for a single hole. Pick a hole with a crossing or a tight tee shot.

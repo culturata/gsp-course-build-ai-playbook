@@ -14,3 +14,12 @@
 !/tests/test_card.py
 !/COURSE_BUILD_PLAYBOOK.md
 !/LICENSE
+!/docs/videos.md
+!/docs/field-notes.md
+!/templates/pre-beta.md
+!/docs/lessons.md
+!/tests/test_guide.py
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/lesson.md
+!/.github/pull_request_template.md

@@ -1,5 +1,7 @@
 # Building a simulator course
 
+[Lesson index](docs/lessons.md) · [Video field guide](docs/videos.md) · [Troubleshooting](docs/field-notes.md) · [Manual review sheet](templates/pre-beta.md)
+
 > **Work in progress (WIP)** — Test each phase on a private copy and record what you verified. The checklist does not establish release readiness.
 
 This playbook follows a course from a blank workspace to a recoverable release. The examples use the OPCD workflow for GSPro. Choose equivalent operations if your editor differs. Verify file formats and compatible editor versions with the tool provider. Use only assets and survey data cleared for your intended distribution.
@@ -97,3 +99,6 @@ Store the editable sources, tool versions, permissions, reproducible export step
 Convert each reusable lesson into an invented failing example, a corrected example and a statement of what the test cannot establish. Repeat the check on the next course.
 
 **Checkpoint** The next builder can reproduce both the build and the evidence behind its release decision.
+## After every review
+
+Before starting the next course, look up the [lesson IDs](docs/lessons.md) for the affected phases. Add the applicable checks to the private handoff. Record new findings privately, then propose a general example for review. Record which checks caught a repeat issue and which ones missed it.

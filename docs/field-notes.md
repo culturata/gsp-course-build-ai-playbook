@@ -1,0 +1,87 @@
+# What a clean scan can miss
+
+**Work in progress.** These checks grew out of hands-on course reviews. They are practical techniques, not official submission requirements. Use the current tool documentation and local rules for your course. Record the exact export and test conditions with each observation.
+
+Start with a symptom. Reproduce it on an unchanged copy. Save the camera, heading, time of day and ball position. Change one thing. Test the same spot again and test a neighboring area that should have stayed unchanged.
+
+## The aerial looks convincing but the shots feel wrong
+
+A good alignment at one point can hide rotation across the property. Compare true north with grid north. Check units and the origin before shifting a drawing. Choose independent controls near opposite corners and in the center. Hold one point back for validation. Compare flat tee pads, bunker bowls and green shoulders with the elevation model. Shadows and seasonal turf color can pull an image match toward the wrong edge.
+
+If several holes are offset in the same direction, inspect registration before moving individual objects. Reproject every dependent layer together on a copy. Confirm the routing and nine order with a dated scorecard. Equal totals can hide completely different holes.
+
+## A clear tee still feels impossible
+
+A trunk-distance test misses a canopy crossing the intended shot. A camera check can miss a branch farther downrange. Keep four results separate.
+
+1. Inspect the tee surface itself. Sample grade across the usable pad and its perimeter. Look for an artificial trench behind the markers. Check crown overhang at both ends of the tee.
+2. Open every enabled tee camera, including forward, junior and short-course starts. Check the ball, aim, flag, yardage and any flanking obstruction. Inspect all pin days.
+3. Model a range of carries and launch heights appropriate to the hole. On a dogleg aim at a playable landing area. Include straight shots and ordinary curves in each direction. Record the first possible contact along the full flight, including the tree ID, distance, height and uncertainty. A broad crown envelope can overstate collisions.
+4. Compare the obstruction with current aerial, height data and side views. Test representative shots in game. Ask the designer about genuine trees. Keep the original if evidence conflicts.
+
+**Control** Check a known open start and an intentionally blocked test line on a disposable copy. Record automatic flyover clipping separately from the player's view and ball contact.
+
+## The fairway has a dark hairline or a kink
+
+Inspect the fairway, blend ribbon and rough as three related surfaces. With the same lighting, compare edge vertex colors, normals and material settings across the seam. If edges disagree in plan, smooth the shared curve and move corresponding vertices together. Preserve the ribbon width. Recheck the lie on each side. Moving only the fairway can expose a crack.
+
+After a redraw, update grass masks and retest the entire old footprint. A tuft rooted in rough can still reach the fairway or path. Inspect blade width at low angles. Align mowing with the intended shot corridor, including a turn in the fairway. Check both directions in low sun.
+
+**Lie check** Drop comparable balls on either side and record the displayed lie, carry and rollout. Tall visual rough and the simulator's lie penalty are separate decisions. Document any deliberate substitution and obtain approval before changing play.
+
+## A cart path or bunker looks wrong from above
+
+Dry mown turf can resemble pavement. Trace the path centerline through the questionable section and sample widths perpendicular to it. Check forks, tight bends, dead ends and the underside of tree cover. Preserve islands inside loops. Join real continuous paths and verify the material remains continuous across the intersection.
+
+Walk each driveway from garage apron to road. Check both elevation and plan view at the curb. Distinguish a genuine planting strip from an unfinished connection. Verify the roof and doorway scale against the footprint and check exposed foundations from the low side.
+
+For bunkers, compare sand edge, lip and face independently. Look for a narrow spike, a missing section, an accidental turf island or a reverse-facing triangle. Inspect from inside the sand and across the green. Hit a shot from the repaired face.
+
+**Related lessons** [Drawing](videos.md#draw-two-connected-holes) and [crossings and sand](videos.md#shape-the-sand-and-crossings).
+
+## A bridge passes every vertical drop but has a black hole beneath it
+
+A top-down ray stops at the deck. It cannot establish the condition of the bank below. Save views looking under each end from both banks. Check the approach along the center, wheel tracks and both edges in both directions. Compare the top visible face with the first collidable surface.
+
+On a test copy repair the bank or ramp where it actually fails. A broad hidden floor can protrude through the deck or catch a ball beside it. Inspect the underside again and roll a ball slowly across the side transition. A straight roll cannot close a sideways-catch report.
+
+| Observation | Next test | Evidence to retain |
+| --- | --- | --- |
+| A scan reports a gap | Profile both faces across and along the seam | Surface names, coordinates, opening width and step height |
+| A visible line has continuous support | Test overlapping faces, normals and material mismatch | Matched close-ups and collision inspection |
+| A profile never completed | Resample locally and inspect the actual spot | Mark unresolved until measured |
+| A repaired area disappears from a report | Match by location and surfaces even if the report renumbers areas | Before and after sections plus a neighboring control |
+
+Run the separate ground scan even when the main submission check is clear. Prioritize dry landing zones, paths, ramps and playable banks. Keep an inventory of incomplete profiles alongside confirmed defects.
+
+## The pond looks like a cutout or the creek flashes blue
+
+Look across the water from ankle height. Separate the bed, bank, water surface, grass mask and penalty line. Check the bed extends to both banks and carries the intended material and color data through crossings. Inspect adjacent lakes at different levels for a higher water plane covering a lower one.
+
+When a pond shrinks, rebuild the newly dry ground and smooth the former bank. Cut the new edge into the ground mesh. Overlaid faces can flicker or leave a lip. Fade three-dimensional grass across the dry transition where references support it. Inspect the blades at the waterline. Keep actual channel openings and avoid a continuous ring of identical reeds.
+
+After a change revisit nearby stakes, drop areas, paths, bank planting and tree bases. Ask for a ruling before changing a boundary. Inspect both reflections and the dry bank from the opposite side.
+
+## A line looks tidy but gives the wrong ruling
+
+Follow every segment in the loaded layout. Compare the long miss behind the green and the miss from the neighboring hole. A fence, house, road or grove alone does not establish white out of bounds or a red penalty area. A dry area can be marked red. A local crossing rule may differ from a rule about where a ball finishes.
+
+Test a near-side control, an entry from each relevant direction and a ball finishing well beyond the line. Use normal play for penalties and relief. Placed balls establish a position or lie only. Preserve the entry point, final position, available menu options and resulting drop.
+
+Dense lines deserve review. Preserve turns, stake transitions and elevations. Compare candidate and original segments along their full lengths and sample rulings on both sides. Never simplify to meet a point quota.
+
+## The trees go black or the frame rate falls
+
+Use the same tree in sunlight and shade. Move toward it and away again while watching the change between the full model and distant billboard. Check tint, silhouette and shadows separately. Inspect ground contact on the downhill side of the trunk. Avoid painting a second dark ring on top of existing ground treatment.
+
+Use the supported vegetation editor on a private copy. Save a baseline view and compare one vegetation group at a time. Before disabling collision on distant scenery, account for neighboring holes, reachable misses and alternate layouts. Keep visible trees unchanged during a performance experiment.
+
+Run baseline, candidate, candidate, baseline under the same resolution, refresh, graphics, vegetation, camera route and display adapter. Log per-hole averages and lows, CPU and GPU load, display changes and competing jobs. Check an unaffected hole too. If a virtual display replaces the physical one or monitoring drops out, label the run diagnostic. Avoid attributing a gain to a single change when several were made.
+
+## A clean card or preview belongs to yesterday's build
+
+Compare every enabled tee and every layout against full-precision distances. Check both nines and the total independently. A correct total can hide an empty back-nine field. Sum source distances before rounding and check how each display rounds individual holes. Do not move markers to reconcile a display-only difference.
+
+Review typed descriptions and both unit systems. Reopen the exact saved candidate. Verify the rendered card and refresh tee, approach and pin images after visible changes. Check that alternate layouts did not inherit a frame from a different nine. Benchmark the same candidate whose files you plan to distribute.
+
+Use the [pre-beta review sheet](../templates/pre-beta.md) before asking anyone else to play.
