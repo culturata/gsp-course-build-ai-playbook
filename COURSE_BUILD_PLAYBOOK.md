@@ -28,7 +28,7 @@ Export a small reference scene and reopen it in the intended viewer. Check dimen
 
 ## 2. Terrain and course identity
 
-Record terrain units, vertical datum, origin, image dates and usage rights. Align the orthophoto to independent landmarks distributed around the site. Reserve at least one landmark as a check. Compare shading and height profiles where a green, bunker or embankment should change grade. Separate tree heights from bare ground.
+Record terrain units, vertical datum, origin, image dates and usage rights. Align the orthophoto to independent landmarks distributed around the site. Reserve at least one landmark as a check. Compare shading and height profiles where a green, bunker or embankment should change grade. Separate tree heights from bare ground. Compare the survey date with opening and renovation dates, because accurate data can describe ground that has since been rebuilt.
 
 Build a view list for each hole. Find a tee view, a landing view, the green looking back and a low view of each crossing. Look for local details that repeat at playing height. Start with a venue-linked account or official tour, then use public tags to find other angles. Optional search services need budget and access checks. Compare imagery dates with renovations. Record uncertainty and leave disputed features unchanged.
 
@@ -46,7 +46,7 @@ Check for duplicate nodes, crossings, open loops, tiny slivers and narrow pinche
 
 Check scale on import into the mesh editor. Preserve a pre-edit copy. Use enough subdivisions to describe bunker lips, banks and smooth transitions. Inspect edge continuity, triangle orientation and face materials. Compare visible and collision geometry. Sample ground from above and sweep along seams from both sides. Look beneath coverings for hidden gaps.
 
-Level usable tee areas with gradual transitions into adjacent slopes. Align mowing to the intended hole direction. Retain green contours supported by measured terrain.
+Level usable tee areas with gradual transitions into adjacent slopes. Compare each tee height with the ground around it so a level pad does not end up in a bowl. Align mowing to the intended hole direction. Retain green contours supported by measured terrain.
 
 **Checkpoint** A cross-section through each high-risk join and an oblique view agree. Retest after triangulation.
 
@@ -68,7 +68,7 @@ Inspect camera views and playable collision independently. Show an authentic obs
 
 ## 7. Water and banks
 
-Trace each shoreline, compare water heights and inspect neighboring surfaces for overlap. Confirm whether a depression is actually wet. Inspect grass at the waterline from a low angle. Keep blades off hard surfaces and avoid continuous artificial reed borders. Validate the playable bank and the rule boundary separately.
+Trace each shoreline, compare water heights and inspect neighboring surfaces for overlap. Confirm whether a depression is actually wet. Inspect grass at the waterline from a low angle. Keep blades off hard surfaces and avoid continuous artificial reed borders. Validate the playable bank and the rule boundary separately. Give new water its own reflection source, look for narrow gaps between water pieces and judge the final color in the simulator.
 
 **Checkpoint** Walk both banks and inspect reflected edges, bridge openings and likely entry and relief positions.
 
@@ -86,7 +86,7 @@ Prioritize permanent features that help a player recognize a shot. Compare an ap
 
 ## 10. Play and review
 
-Verify every layout, tee, pin day, hazard, boundary, condition and scorecard. Use the [inspection matrix](docs/build.md) and [review log](templates/review.csv). Check pin slopes and roll at maximum intended green speed. Inspect meshes with collision visualization enabled. Watch the whole benchmark. Reproduce real drops and penalties during normal play. Record placement tests separately.
+Verify every layout, tee, pin day, hazard, boundary, condition and scorecard. Use the [inspection matrix](docs/build.md) and [review log](templates/review.csv). Check pin slopes and roll at maximum intended green speed. Inspect meshes with collision visualization enabled. Watch the whole benchmark. Reproduce real drops and penalties during normal play. Record placement tests separately. Label each result as [written, built, checked, seen or played](docs/field-notes.md#every-check-passes-and-the-course-still-looks-wrong) so that a passing scan is never reported as a played hole.
 
 Run the submission checker against the exact candidate, resolve warnings and investigate incomplete scans. Play several rounds. Repeat affected checks after every correction. Have the designer perform the manual review before requesting volunteer time. Confirm current community requirements and obtain the necessary approvals before distribution.
 

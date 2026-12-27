@@ -13,6 +13,13 @@
 | L07 | 10 | [A clean boundary gives the wrong ruling](field-notes.md#a-line-looks-tidy-but-gives-the-wrong-ruling) | Confirm the local rule and play real entries from each relevant direction. |
 | L08 | 8, 10 | [Distant trees change color or performance drops](field-notes.md#the-trees-go-black-or-the-frame-rate-falls) | Watch the same tree through distance transitions and compare repeat flights under matched load. |
 | L09 | 10 | [The total is right but the back nine is zero](field-notes.md#a-clean-card-or-preview-belongs-to-yesterdays-build) | Run the [arithmetic check](../tools/check_card.py) and inspect the reopened card and layout images separately. |
+| L10 | 10 | [Every check passes and the course still looks wrong](field-notes.md#every-check-passes-and-the-course-still-looks-wrong) | Label each result written, built, checked, seen or played. Plant a known fault before trusting a check. |
+| L11 | 7 | [New water has the wrong color or a hard color jump](field-notes.md#new-water-reflects-the-wrong-place) | Find which reflection probe each water surface uses, then judge the color in game. |
+| L12 | 7, 10 | [A thin strip of ground runs along a creek](field-notes.md#a-thin-strip-splits-the-water) | Look for narrow gaps between water pieces and compare them with the penalty and boundary lines. |
+| L13 | 4 | [The tee is level but sits in a bowl](field-notes.md#a-level-tee-sits-in-a-bowl) | Compare the height of each tee with the ground around it as well as its slope. |
+| L14 | 2 | [Accurate terrain shows ground that no longer exists](field-notes.md#the-survey-is-older-than-the-course) | Compare the survey date with opening and renovation dates before tracing. |
+| L15 | 10 | [The simulator crashes when the course is selected](field-notes.md#the-course-crashes-when-it-is-selected) | Check the layout file for null values and unfinished holes, then load the exact candidate. |
+| L16 | 10 | [An updated listing still delivers the old build](field-notes.md#the-update-still-delivers-the-old-build) | Read back the version, layout file, download link and package digest after saving. |
 
 ## Worked example · L09
 

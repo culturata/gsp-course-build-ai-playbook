@@ -14,6 +14,8 @@ Copy this sheet outside the public repository. Use one sheet per layout and test
 ## Review each hole
 
 - [ ] Walk the tee, landing area, green, ground edges and the underside of each crossing. Inspect both sides of every bridge.
+- [ ] Look along every creek and shoreline in the simulator. Check for color jumps, thin strips of ground and water outside its penalty area.
+- [ ] Compare the height of each tee with the ground around it.
 - [ ] In GreenKeeper fly the entire out-of-bounds line and every hazard loop. Check ruling evidence, stakes, drop points and neighboring holes.
 - [ ] Turn on Collider Inspector and repeat the flight. Check playable trees, visual-only props, missing ground, buried surfaces and side contact.
 - [ ] Click every camera icon for every enabled tee set. Review alternate starts at player height. Count inspected starts against the actual layout.
@@ -33,4 +35,5 @@ Copy this sheet outside the public repository. Use one sheet per layout and test
 - [ ] Every finding has a disposition, a reason it was missed, before and after evidence and a repeatable check. Explain any remaining uncertainty.
 - [ ] The designer completed the manual review and approved this exact candidate for critique. Keep one course in review at a time so lessons carry forward.
 - [ ] A human handles submission and communication under the current community rules. Keep independent publication approval separate from beta feedback.
+- [ ] After an update is saved, reopen the form. Read back the version, layout file, download link and package digest.
 - [ ] Match new findings to the [lesson index](../docs/lessons.md). Carry the relevant checks into the next handoff. Keep source evidence private.

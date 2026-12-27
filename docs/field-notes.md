@@ -85,3 +85,63 @@ Compare every enabled tee and every layout against full-precision distances. Che
 Review typed descriptions and both unit systems. Reopen the exact saved candidate. Verify the rendered card and refresh tee, approach and pin images after visible changes. Check that alternate layouts did not inherit a frame from a different nine. Benchmark the same candidate whose files you plan to distribute.
 
 Use the [pre-beta review sheet](../templates/pre-beta.md) before asking anyone else to play.
+
+## Every check passes and the course still looks wrong
+
+A check proves only what it measured. Give every result one of these labels and never describe it with a stronger one.
+
+| Label | Meaning |
+| --- | --- |
+| Written | The change is in a file |
+| Built | The export finished without errors |
+| Checked | A named check passed on that exact build |
+| Seen | Someone looked at that build in the simulator from where a player stands |
+| Played | A person hit shots there |
+
+Before relying on a check, plant a known fault on a disposable copy and confirm that the check finds it. Run it on a clean area too, where it should report nothing. A script that matches objects by name should stop when the count differs from the expected one. Count the finished outputs instead of the commands that ran.
+
+If a mark in a picture is unexplained, inspect it close up before giving it a name. A dark sliver at the foot of a wall could be grass, a shadow or a spike of ground. After any repair, repeat every check that covers the area it touched.
+
+## New water reflects the wrong place
+
+Water copied from another part of the course can keep the reflection source of the original. A creek may then look flat olive or change color abruptly between pieces, even though its shape is correct.
+
+List every water surface with its reflection probe and the distance between them. Give new water a probe near its own location. Connected pieces of one creek may need to share a probe so the color stays continuous. Review box projection as well, because a small box can give each piece a different result.
+
+**Control** Compare the new water with an untouched lake under the same light. Pictures rendered in batch mode may leave out real-time reflections, so confirm that the probe was drawn before judging color from one. Make the final comparison in the simulator.
+
+## A thin strip splits the water
+
+Separate water outlines can meet along a shared line and leave a gap too narrow to notice from above. Look for one where a penalty line and an out-of-bounds line run side by side.
+
+Join the water outlines on a copy and list the narrow gaps between them. Compare each gap with the aerial and keep real islands and crossings. Close an accidental gap in the water without moving a rule line.
+
+**Ruling check** Closing the gap can leave a band of water that is in bounds and outside the penalty area. Measure any such band and play a ball into it. A continuous surface does not establish a correct ruling.
+
+## A level tee sits in a bowl
+
+A slope test can pass on a tee that was flattened too low. This can happen when the tee outline reaches onto a bank and the leveling tool settles on a height below the real pad.
+
+For each tee compare the height of the usable pad with the ground just outside it on every side. Investigate a tee that is lower than its surroundings all the way round. Compare it with the elevation data and a ground photograph, since a few real tees do sit low. Rebuild an accidental bowl at the height of the original plateau, then recheck the slope, the surround and the marker positions.
+
+**Control** Use one tee known to be raised and one test tee lowered on a disposable copy.
+
+## The survey is older than the course
+
+Precise elevation data can describe ground that was later rebuilt. Record the capture date of the elevation data and the imagery separately. Compare both with the opening date and any renovation, including the source used by a terrain service.
+
+If the survey came first, look for greens, bunkers and tees that appear in recent imagery but have no matching shape in the elevation. Find a newer survey or mark the affected holes as estimated. Do not shift a drawing to fit ground that has since changed.
+
+## The course crashes when it is selected
+
+A layout file can be valid text and still stop the simulator. Null values where the simulator expects a list or a position are one confirmed cause. Holes that a short layout does not use are a likely place to find them.
+
+Work on a copy of the layout file. Compare it with one from a course that loads, field by field. Where the simulator expects a list, use an empty list instead of null. Look at hazards, tees and pins on unused holes first. A layout may also need an out-of-bounds line before it will load.
+
+**Control** Load a known working course first, then the candidate. Record the simulator version because this behavior can change.
+
+## The update still delivers the old build
+
+A submission form can keep the previous layout file, download link or uploaded package when only one of them is replaced. A typed version number may also fail to save.
+
+Replace every item that belongs to the build. Save, reopen the form and read each value back. Compare the digest shown by the service with the digest of the package you tested. Stop before submitting if any value differs, since a repeated submission can send testers another notice.
