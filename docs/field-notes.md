@@ -88,6 +88,10 @@ Use the [pre-beta review sheet](../templates/pre-beta.md) before asking anyone e
 
 ## Every check passes and the course still looks wrong
 
+A benchmark scores well, but a branch fills the forward tee view. The designer watched the main flight and skipped the second camera. Open each camera beside every enabled tee set in GreenKeeper and compare the reviewed starts with the export. If 35 of 36 were viewed, leave the review open. Retest the affected views and shot windows after a change.
+
+For a second example, a path can look continuous while its collider is missing. Fly the same stretch with Collider Inspector on. Most playable surfaces should show pink mesh colliders. Expect green on tree trunks and limbs and blue spheres for leaves. Some objects can be yellow. Check their intended role. Treat red as a missing collider physics warning and investigate every green non-tree. Identify the object, verify the mesh and physics material, then test contact. Keep intentionally unreachable scenery visual-only where supported by evidence. Never dismiss an unexplained warning. Log the location and compare a known good section. A color alone cannot establish how the ball will roll.
+
 A check proves only what it measured. Give every result one of these labels and never describe it with a stronger one.
 
 | Label | Meaning |

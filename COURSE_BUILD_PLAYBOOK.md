@@ -88,7 +88,9 @@ Prioritize permanent features that help a player recognize a shot. Compare an ap
 
 Verify every layout, tee, pin day, hazard, boundary, condition and scorecard. Use the [inspection matrix](docs/build.md) and [review log](templates/review.csv). Check pin slopes and roll at maximum intended green speed. Inspect meshes with collision visualization enabled. Watch the whole benchmark. Reproduce real drops and penalties during normal play. Record placement tests separately. Label each result as [written, built, checked, seen or played](docs/field-notes.md#every-check-passes-and-the-course-still-looks-wrong) so that a passing scan is never reported as a played hole.
 
-Run the submission checker against the exact candidate, resolve warnings and investigate incomplete scans. Play several rounds. Repeat affected checks after every correction. Have the designer perform the manual review before requesting volunteer time. Confirm current community requirements and obtain the necessary approvals before distribution.
+Before beta, the designer personally completes the [manual review sheet](templates/pre-beta.md) on each layout of the exact export. Run the Beta Submission Assistant, address every flag and repeat affected checks after corrections. Fly the boundaries and hazards in GreenKeeper, inspect colliders, open every tee camera and review every pin at maximum Stimp. Verify conditions and the scorecard. Watch the entire benchmark and play several rounds in GSPro.
+
+Apply the same standard to every build, including AI-assisted work. Hold submission until the designer has reviewed the evidence and closed the checks. Confirm the latest community instructions. Beta feedback and volunteer human approval for publication are separate steps.
 
 **Checkpoint** Every open issue is disclosed with its evidence and decision. Preserve the tested digest when packaging.
 
